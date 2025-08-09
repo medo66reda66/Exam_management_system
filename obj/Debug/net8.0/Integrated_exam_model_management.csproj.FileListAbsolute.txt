@@ -1,0 +1,14 @@
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\bin\Debug\net8.0\Integrated_exam_model_management.exe
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\bin\Debug\net8.0\Integrated_exam_model_management.deps.json
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\bin\Debug\net8.0\Integrated_exam_model_management.runtimeconfig.json
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\bin\Debug\net8.0\Integrated_exam_model_management.dll
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\bin\Debug\net8.0\Integrated_exam_model_management.pdb
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.GeneratedMSBuildEditorConfig.editorconfig
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.AssemblyInfoInputs.cache
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.AssemblyInfo.cs
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.csproj.CoreCompileInputs.cache
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.dll
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\refint\Integrated_exam_model_management.dll
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.pdb
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\Integrated_exam_model_management.genruntimeconfig.cache
+F:\back end .net\contant of OOP\Integrated_exam_model_management\Integrated_exam_model_management\obj\Debug\net8.0\ref\Integrated_exam_model_management.dll
